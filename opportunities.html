@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunities | GotTalent</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="logo" href="index.html">Got<span>Talent.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="index.html">Home</a><a class="active" href="opportunities.html">Opportunities</a>
+        <a href="talents.html">Find Talent</a><a href="about.html">About Us</a></nav>
+        <div class="header-actions"><button class="btn btn-light demo-action">Log in</button>
+            <button class="btn btn-primary demo-action">Sign up</button></div></header>
+<main>
+<section class="page-hero"><span class="eyebrow">MAKE YOUR NEXT MOVE</span>
+    <h1>Opportunities that move <span>you forward.</span></h1>
+    <p>Find internships, freelance projects, training programs, and more.</p></section>
+<section class="section listing-section">
+<div class="search-panel"><label for="opportunitySearch">Search opportunities</label>
+    <div class="search-row"><input id="opportunitySearch" type="search" placeholder="Try “designer” or “developer”">
+        <select id="typeFilter" aria-label="Filter by type"><option value="all">All types</option>
+            <option value="internship">Internship</option>
+            <option value="freelance">Freelance</option><option value="training">Training</option>
+        </select><button class="btn btn-primary" id="searchButton">Search</button></div></div>
+<div class="listing-heading"><h2>Latest opportunities</h2><span id="resultCount">6 opportunities</span></div>
+<div class="opportunity-grid listing-grid" id="opportunityList">
+<article class="opportunity-card searchable-card" data-type="internship"><div class="company-row">
+    <span class="company-logo logo-purple">D</span><span class="tag">Internship</span></div>
+    <h3>Junior UI Designer</h3><p class="company-name">DesignLab Studio</p><div class="card-meta"><span>⌖ Remote</span>
+    <span>◷ Part-time</span></div><button class="card-link demo-action">View details <span>→</span></button></article>
+<article class="opportunity-card searchable-card" data-type="freelance">
+    <div class="company-row"><span class="company-logo logo-orange">C</span>
+        <span class="tag">Freelance</span></div><h3>Front-End Developer</h3>
+        <p class="company-name">CodeCraft</p><div class="card-meta"><span>⌖ Hybrid</span>
+        <span>◷ Project-based</span></div>
+        <button class="card-link demo-action">View details <span>→</span></button></article>
+<article class="opportunity-card searchable-card" data-type="training"></article>
+<div class="company-row"><span class="company-logo logo-green">M</span><span class="tag">Training</span>
+</div><h3>Digital Marketing Trainee</h3><p class="company-name">Growth House</p>
+<div class="card-meta"><span>⌖ On-site</span>
+<span>◷ Full-time</span></div><button class="card-link demo-action">View details <span>→</span></button></article>
+<article class="opportunity-card searchable-card" data-type="internship">
+    <div class="company-row"><span class="company-logo logo-blue">N</span>
+        <span class="tag">Internship</span>
+    </div><h3>Content Writer Intern</h3>
+    <p class="company-name">North Creative</p>
+    <div class="card-meta"><span>⌖ Remote</span>
+        <span>◷ Part-time</span></div><button class="card-link demo-action">View details <span>→</span></button>
+    </article>
+<article class="opportunity-card searchable-card" data-type="freelance">
+    <div class="company-row"><span class="company-logo logo-pink">P</span>
+        <span class="tag">Freelance</span></div><h3>Social Media Designer</h3>
+        <p class="company-name">Pixel Point</p><div class="card-meta">
+            <span>⌖ Remote</span><span>◷ Project-based</span></div>
+            <button class="card-link demo-action">View details <span>→</span></button></article>
+<article class="opportunity-card searchable-card" data-type="training">
+    <div class="company-row"><span class="company-logo logo-yellow">L</span>
+        <span class="tag">Training</span></div>
+        <h3>Data Analysis Program</h3><p class="company-name">LearnForward</p>
+        <div class="card-meta"><span>⌖ Online</span><span>◷ Flexible</span></div>
+        <button class="card-link demo-action">View details <span>→</span></button></article>
+</div><p class="empty-state" id="emptyState" hidden>No matching opportunities. Try another search.</p>
+</section>
+</main>
+<footer class="site-footer"><div class="footer-main"><div><a class="logo footer-logo" href="index.html">Got<span>Talent.</span></a><p>Connecting potential with opportunity.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="opportunities.html">Opportunities</a><a href="talents.html">Find Talent</a><a href="about.html">About Us</a></div></div><div class="footer-bottom"><span>© 2026 GotTalent. All rights reserved.</span><span>Made for people with potential. ✦</span></div></footer><button class="back-to-top" aria-label="Back to top">↑</button><div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
